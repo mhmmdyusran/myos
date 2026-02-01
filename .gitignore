@@ -1,0 +1,37 @@
+# Compiled files
+*.o
+*.elf
+*.bin
+
+# Build artifacts
+build/
+*.iso
+*.img
+*.map
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Emulator and VM files
+*.qcow2
+*.vdi
+*.vmdk
+
+# Dependencies and tools
+.cache/
+.ccache/
+
+# OS-specific files
+Thumbs.db
+
+# Debugging files
+*.core
+gdb_history
+vgcore.*
